@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Portfolio | DevStudio - Our Recent Web Development Projects</title>
+    <meta name="description" content="Browse our portfolio of stunning websites and web applications. View our recent projects in web development, e-commerce, and more.">
+    <meta name="keywords" content="portfolio, web development projects, website examples, our work">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-inner"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-code"></i></span>
+                <span class="logo-text">Dev<span class="highlight">Studio</span></span>
+            </a>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="login.html" class="nav-link btn-login"><i class="fas fa-user"></i> Client Portal</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h1>Our Portfolio</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="separator">/</span>
+                    <span class="current">Portfolio</span>
+                </nav>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-section">
+        <div class="container">
+            <div class="portfolio-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+                <button class="filter-btn" data-filter="app">Mobile App</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="portfolio-full-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-full-item" data-aos="fade-up" data-aos-delay="100" data-category="web">
+                    <div class="portfolio-full-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="E-Commerce Platform" loading="lazy">
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3>E-Commerce Platform</h3>
+                                <p>Web Development</p>
+                                <div class="overlay-links">
+                                    <a href="#" class="view-project" data-project="project1"><i class="fas fa-external-link-alt"></i> View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="portfolio-full-item" data-aos="fade-up" data-aos-delay="200" data-category="ecommerce">
+                    <div class="portfolio-full-image">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd8575f6a5?w=600" alt="Corporate Website" loading="lazy">
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3>Corporate Website</h3>
+                                <p>E-Commerce</p>
+                                <div class="overlay-links">
+                                    <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="portfolio-full-item" data-aos="fade-up" data-aos-delay="300" data-category="app">
+                    <div class="portfolio-full-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Dashboard Application" loading="lazy">
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3>Dashboard App</h3>
+                                <p>Mobile App</p>
+                                <div class="overlay-links">
+                                    <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 4 -->
+                <div class="portfolio-full-item" data-aos="fade-up" data-aos-delay="400" data-category="web">
+                    <div class="portfolio-full-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Portfolio Website" loading="lazy">
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3>Portfolio Website</h3>
+                                <p>Web Development</p>
+                                <div class="overlay-links">
+                                    <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 5 -->
+                <div class="portfolio-full-item" data-aos="fade-up" data-aos-delay="500" data-category="design">
+                    <div class="portfolio-full-image">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd8575f6a5?w=600" alt="UI/UX Design" loading="lazy">
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3>UI/UX Design</h3>
+                                <p>Design</p>
+                                <div class="overlay-links">
+                                    <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 6 -->
+                <div class="portfolio-full-item" data-aos="fade-up" data-aos-delay="600" data-category="ecommerce">
+                    <div class="portfolio-full-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600" alt="Online Store" loading="lazy">
+                        <div class="portfolio-full-overlay">
+                            <div class="overlay-content">
+                                <h3>Online Store</h3>
+                                <p>E-Commerce</p>
+                                <div class="overlay-links">
+                                    <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="portfolio-load-more" data-aos="fade-up">
+                <button class="btn btn-primary" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i> Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Have a Project in Mind?</h2>
+                <p>Let's discuss your idea and turn it into an amazing website!</p>
+                <a href="contact.html" class="btn btn-primary btn-lg">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                        <a href="index.html" class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-code"></i></span>
+                            <span class="logo-text">Dev<span class="highlight">Studio</span></span>
+                        </a>
+                        <p>Professional web development services helping businesses grow online.</p>
+                        <div class="social-links">
+                            <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                            <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="portfolio.html"><i class="fas fa-chevron-right"></i> Portfolio</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                        <h4>Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Web Development</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> E-Commerce</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> CMS Solutions</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> App Development</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                        <h4>Contact Info</h4>
+                        <ul class="contact-info">
+                            <li><i class="fas fa-map-marker-alt"></i><span>123 Web Street, Tech City</span></li>
+                            <li><i class="fas fa-phone"></i><span><a href="tel:+1234567890">+1 (234) 567-890</a></span></li>
+                            <li><i class="fas fa-envelope"></i><span><a href="mailto:info@yourwebsite.com">info@yourwebsite.com</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 DevStudio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
